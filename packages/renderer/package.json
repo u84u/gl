@@ -1,0 +1,7 @@
+{
+  "name": "@u84u/renderer",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Placeholder: batched WebGPU/WebGL2 renderer, built in Phase 3",
+  "type": "module"
+}

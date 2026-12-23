@@ -1,0 +1,7 @@
+{
+  "name": "@u84u/glx",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Placeholder: JSX UI framework on the renderer, built in Phase 5 (working title)",
+  "type": "module"
+}

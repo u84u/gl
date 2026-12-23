@@ -34,7 +34,9 @@ try {
     tempDir,
     "--json",
   ], { cwd: projectRoot }));
-  const tarballPath = join(tempDir, packed[0].filename);
+  // npm 12 keys the result by package name; earlier versions return an array.
+  const [packedPackage] = Object.values(packed);
+  const tarballPath = join(tempDir, packedPackage.filename);
 
   mkdirSync(consumerDir, { recursive: true });
   writeFileSync(join(consumerDir, "package.json"), JSON.stringify({ name: "gl-package-smoke", private: true, type: "module" }));

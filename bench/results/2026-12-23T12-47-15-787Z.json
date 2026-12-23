@@ -1,0 +1,115 @@
+{
+  "date": "2026-12-23T12:47:15.787Z",
+  "count": 1000000,
+  "cpu": "Intel(R) Core(TM) Ultra 7 255HX",
+  "results": [
+    {
+      "gpu": "low",
+      "renderer": "ANGLE (Intel, Intel(R) Graphics (0x00007D67) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "browser": "159.0.8154.110",
+      "pixels": {
+        "canvas2d": {
+          "differentPercent": 0,
+          "drawnPercent": 94.29441550925925
+        },
+        "webgl2": {
+          "differentPercent": 0.003423996913580247,
+          "drawnPercent": 94.29451195987654
+        },
+        "webgpu": {
+          "differentPercent": 0.00400270061728395,
+          "drawnPercent": 94.29456018518519
+        }
+      },
+      "cases": {
+        "canvas2d": {
+          "frames": 10,
+          "median": 723.3800000101328,
+          "p95": 746.984999999404,
+          "drainedMean": 635.0819999992848,
+          "jsMedian": 722.2000000029802,
+          "gpuMedian": null
+        },
+        "canvas2d-cpu": {
+          "frames": 10,
+          "median": 271.7199999988079,
+          "p95": 276.8949999958277,
+          "drainedMean": 271.22699999958274,
+          "jsMedian": 267.67000000178814,
+          "gpuMedian": null
+        },
+        "webgl2": {
+          "frames": 294,
+          "median": 6.7249999940395355,
+          "p95": 8.924999997019768,
+          "drainedMean": 6.8744047619148985,
+          "jsMedian": 0.025000005960464478,
+          "gpuMedian": 5.813541
+        },
+        "webgpu": {
+          "frames": 290,
+          "median": 7.0250000059604645,
+          "p95": 8.969999998807907,
+          "drainedMean": 6.958448275872346,
+          "jsMedian": 0.07500000298023224,
+          "gpuMedian": 5.342466,
+          "adapter": "intel xe-lpg Intel(R) Graphics"
+        }
+      }
+    },
+    {
+      "gpu": "high",
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5060 Laptop GPU (0x00002D59) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "browser": "159.0.8154.110",
+      "pixels": {
+        "canvas2d": {
+          "differentPercent": 0,
+          "drawnPercent": 94.29441550925925
+        },
+        "webgl2": {
+          "differentPercent": 0.00318287037037037,
+          "drawnPercent": 94.29451195987654
+        },
+        "webgpu": {
+          "differentPercent": 0.0037615740740740743,
+          "drawnPercent": 94.29456018518519
+        }
+      },
+      "cases": {
+        "canvas2d": {
+          "frames": 10,
+          "median": 239.66999998688698,
+          "p95": 258.29500000178814,
+          "drainedMean": 243.66050000041724,
+          "jsMedian": 237.36499999463558,
+          "gpuMedian": null
+        },
+        "canvas2d-cpu": {
+          "frames": 10,
+          "median": 269.2099999934435,
+          "p95": 275.69499999284744,
+          "drainedMean": 268.0605000004172,
+          "jsMedian": 265.65000000596046,
+          "gpuMedian": null
+        },
+        "webgl2": {
+          "frames": 1389,
+          "median": 1.1600000113248825,
+          "p95": 2.695000007748604,
+          "drainedMean": 1.4425845932325414,
+          "jsMedian": 0.015000000596046448,
+          "gpuMedian": 1.175232
+        },
+        "webgpu": {
+          "frames": 1265,
+          "median": 0.48499999940395355,
+          "p95": 4.550000011920929,
+          "drainedMean": 1.5848063241116144,
+          "jsMedian": 0.03999999165534973,
+          "gpuMedian": 1.418272,
+          "adapter": "nvidia blackwell NVIDIA GeForce RTX 5060 Laptop GPU"
+        }
+      }
+    }
+  ]
+}

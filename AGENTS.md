@@ -2,7 +2,13 @@
 
 Compiler for `gl`, a statically-typed shading language that transpiles to GLSL (450, ES 3.00) and WGSL.
 
+## Repository layout
+
+npm workspaces monorepo. `packages/gl` is the compiler; `bench` holds the rendering benchmark; `packages/renderer` and `packages/glx` are placeholders. Every path below is relative to `packages/gl`.
+
 ## Commands
+
+Run from the repository root. Commands marked † exist only in the compiler package: add `-w @u84u/gl`.
 
 Development and CI require **Node.js 22.12.0 or newer**. CI tests Node 22.12 and Node 24 on Linux, Windows, and macOS. The WGSL fixtures are independently validated by Naga via `naga-wasi-cli` during `npm test`.
 
@@ -10,13 +16,14 @@ Development and CI require **Node.js 22.12.0 or newer**. CI tests Node 22.12 and
 |---------|---------|
 | `npm run typecheck` | `tsc --noEmit` — strict, run before every change |
 | `npm test` | `vitest run` — full test suite, including Playwright WebGL2 render checks |
-| `npm run test:render` | Only the Playwright WebGL2 render checks |
+| `npm run test:render` † | Only the Playwright WebGL2 render checks |
 | `npm run test:package` | Packs and installs the tarball into a clean consumer, then checks exports and CLI |
 | `npm run install:browsers` | Downloads Playwright Chromium for render tests |
-| `npm run coverage` | `vitest run --coverage` |
+| `npm run coverage` † | `vitest run --coverage` |
 | `npm run build` | `tsup` bundle to `dist/` (ESM only, clean output) |
-| `npm run dev` | `tsup --watch` |
-| `npm run lsp` | `tsx src/lsp/server.ts` |
+| `npm run dev` † | `tsup --watch` |
+| `npm run bench` | 1M-rectangle benchmark in a visible Chrome window; run it alone |
+| `npm run lsp` † | `tsx src/lsp/server.ts` |
 
 Render tests use Playwright Chromium with WebGL2 (SwiftShader fallback) and need `npm run install:browsers` once per machine.
 
