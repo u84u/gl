@@ -109,4 +109,4 @@ Render validation runs through Playwright against the standalone WebGL2 page in 
 
 ## License
 
-CC BY 4.0
+MIT

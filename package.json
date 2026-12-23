@@ -52,7 +52,7 @@
     "transpiler"
   ],
   "author": "u84u",
-  "license": "CC-BY-4.0",
+  "license": "MIT",
   "type": "module",
   "publishConfig": {
     "access": "public"
